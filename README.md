@@ -90,13 +90,13 @@ Performed necessary transformations to improve data consistency and usability.
 
 The final cleaned dataset generated after the data-cleaning process.
 
-[**View / Download Cleaned Dataset**](Task%201/Finalized/ApexPlanet_Cleaned_Dataset.csv)
+[**View / Download Cleaned Dataset**](/Finalized/ApexPlanet_Cleaned_Dataset.csv)
 
 ### 2. SQL Cleaning Script
 
 Contains the SQL queries used to inspect, profile, clean, transform, and validate the dataset.
 
-[**View SQL Cleaning Script**](Task%201/Finalized/ApexPlanet_Data_Cleaning.sql)
+[**View SQL Cleaning Script**](/Finalized/ApexPlanet_Data_Cleaning.sql)
 
 ## Learning Outcomes
 
